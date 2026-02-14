@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Neha 💕 | Happy Valentine's Day</title>
+    <meta name="description" content="A special Valentine's Day message for Neha">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating hearts and decorations background -->
+    <div class="decorations-container" id="decorationsContainer"></div>
+    
+    <!-- Progress indicator -->
+    <div class="progress-container" id="progressContainer">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <p class="progress-text" id="progressText">Question 1 of 4</p>
+    </div>
+    
+    <!-- Screen 1: Welcome -->
+    <div class="container screen active" id="screen1">
+        <div class="card">
+            <div class="teddy-decoration left">🧸</div>
+            <div class="chocolate-decoration right">🍫</div>
+            <h1 class="title">
+                <span class="heart-icon">💖</span>
+                Hello Neha!
+                <span class="heart-icon">💖</span>
+            </h1>
+            <div class="message">
+                <p class="main-question">Happy Valentine's Day! ✨</p>
+                <p class="sub-text">I've prepared something special just for you. Ready for a little fun?</p>
+            </div>
+            <button class="btn btn-primary" onclick="nextScreen(2)">Let's Go! 💕</button>
+        </div>
+    </div>
+    
+    <!-- Screen 2: Question 1 - Playful -->
+    <div class="container screen" id="screen2">
+        <div class="card">
+            <div class="rose-decoration left">🌹</div>
+            <div class="gift-decoration right">🎁</div>
+            <h2 class="question-title">Question 1</h2>
+            <p class="main-question">If I were a chocolate, which one would I be? 🍫</p>
+            <div class="options">
+                <button class="btn btn-option" onclick="answerQuestion(2, 'sweet')">
+                    Sweet Dark Chocolate 🍫
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(2, 'nutty')">
+                    A Little Nutty 🥜
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(2, 'smooth')">
+                    Smooth & Irresistible 😋
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(2, 'mixed')">
+                    Mixed Feelings 😅
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Screen 3: Question 2 - Next Trip Planning -->
+    <div class="container screen" id="screen3">
+        <div class="card">
+            <div class="teddy-decoration left">🧸</div>
+            <div class="heart-decoration right">✈️</div>
+            <h2 class="question-title">Question 2</h2>
+            <p class="main-question">When are we planning our next trip? 🗺️😁</p>
+            <div class="options">
+                <button class="btn btn-option" onclick="answerQuestion(3, 'soon')">
+                    Very Soon! 🚀
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(3, 'thinking')">
+                    Still Thinking... 🤔
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(3, 'surprise')">
+                    It's a Surprise! 🎁
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(3, 'whenever')">
+                    Whenever You Say! 😊
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Screen 4: Question 3 - Jodhpur Trip -->
+    <div class="container screen" id="screen4">
+        <div class="card">
+            <div class="chocolate-decoration left">🏰</div>
+            <div class="balloon-decoration right">🐪</div>
+            <h2 class="question-title">Question 3</h2>
+            <p class="main-question">Jodhpur kab ghuma rahi hai? 😄🌵</p>
+            <div class="options">
+                <button class="btn btn-option" onclick="answerQuestion(4, 'march')">
+                    March Mein Chalte Hain! 🏜️
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(4, 'winter')">
+                    Next Winter For Sure! ❄️
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(4, 'rajasthan')">
+                    Pura Rajasthan Hi Ghuma Denge! 👑
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(4, 'surprise')">
+                    Surprise Trip! 🎉
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Screen 5: Question 4 - Best Trip Part -->
+    <div class="container screen" id="screen5">
+        <div class="card">
+            <div class="rose-decoration left">🌊</div>
+            <div class="teddy-decoration right">🍻</div>
+            <h2 class="question-title">Question 4</h2>
+            <p class="main-question">Iss trip ka best part kya tha? 😂🎊</p>
+            <div class="options">
+                <button class="btn btn-option" onclick="answerQuestion(5, 'rafting')">
+                    River Rafting! 🚣‍♀️💦
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(5, 'party')">
+                    Daaru Party! 🍻😜
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(5, 'both')">
+                    Both Equally Fun! 🎉
+                </button>
+                <button class="btn btn-option" onclick="answerQuestion(5, 'you')">
+                    Being With You! 💕😊
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Screen 6: The Big Question -->
+    <div class="container screen" id="screen6">
+        <div class="card">
+            <div class="teddy-decoration left large">🧸</div>
+            <div class="rose-decoration right large">🌹</div>
+            <div class="chocolate-decoration top">🍫</div>
+            <h1 class="title romantic-title">
+                <span class="heart-icon">💖</span>
+                Neha
+                <span class="heart-icon">💖</span>
+            </h1>
+            <div class="message">
+                <p class="main-question">Will you be my Next Trip Partner?</p>
+                <p class="sub-text">This is the moment I've been waiting for...💕</p>
+            </div>
+            <div class="button-container">
+                <button class="btn btn-yes" id="btnYes">
+                    Yes! 💕
+                </button>
+                <button class="btn btn-no" id="btnNo">
+                    No
+                </button>
+            </div>
+            <p class="hint" id="hint"></p>
+        </div>
+    </div>
+    
+    <!-- Screen 7: Success screen -->
+    <div class="container screen" id="screen7">
+        <div class="card success-card">
+            <div class="success-animation">
+                <div class="heart-burst">
+                    <span class="burst-heart">💖</span>
+                    <span class="burst-heart">💕</span>
+                    <span class="burst-heart">💗</span>
+                    <span class="burst-heart">💓</span>
+                    <span class="burst-heart">💖</span>
+                    <span class="burst-heart">💕</span>
+                </div>
+            </div>
+            
+            <div class="celebration-decorations">
+                <span class="float-decoration">🧸</span>
+                <span class="float-decoration">🍫</span>
+                <span class="float-decoration">🌹</span>
+                <span class="float-decoration">🎁</span>
+            </div>
+            
+            <h1 class="success-title">Yay! 🎉</h1>
+            
+            <div class="success-message">
+                <p class="romantic-text">Dear Neha,</p>
+                <p class="love-letter">
+                    Every trip with you is the best adventure! 🗺️✨
+                    <br><br>
+                    From river rafting to late-night daaru parties, every moment is pure fun and laughter! 
+                    I'm so grateful you said yes to being my trip partner! 🎉💕
+                    <br><br>
+                    Whether it's exploring Jodhpur or planning our next crazy adventure, 
+                    I can't wait to create more unforgettable memories with you!
+                    <br><br>
+                    Here's to many more trips, lots of fun, and endless enjoyment together! 🚀�
+                </p>
+                <p class="signature">Your Trip Partner Forever 💖✈️</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Confetti canvas -->
+    <canvas id="confettiCanvas"></canvas>
+    
+    <script src="script.js"></script>
+</body>
+</html>
